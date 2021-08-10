@@ -1,8 +1,19 @@
-Welcome to the Math wiki!
+# Welcome to the Math wiki!
+## by [Nicolas Dewolf](https://kermit.ugent.be/phd.php?author=N.%20Dewolf)
 
-This project started a while ago when I was an undergrad student at Ghent University (Belgium). It allowed me to summarize all the topics that I found interesting. However, the initial purpose was quickly forgotten. Instead of summarizing the courses that I took, my interest in more exotic topics increased and I started to use this compendium as a means to remember what I learned. Although all chapters are mathematical in nature, most chapters are even purely focused on mathematics, the motivating force was, is and will remain the understanding of the physical laws of Nature.
+### Purpose of the project
 
+This project started a while ago when I was an undergrad student at Ghent University (Belgium). This compendium allowed me to summarize all the topics that I found interesting. However, the initial purpose was quickly forgotten. Instead of summarizing the courses that I took, my interest in more exotic topics increased and I started to use this compendium as a means to remember what I learned. Although all chapters are mathematical in nature, most chapters are even purely focused on mathematics, the motivating force was, is and will remain the understanding of the physical laws of Nature.
 
+### Current goals
+
+After my career switch in 2020 (from the Physics department to the Bio-science department) this project got yet another purpose. Now it also served as the primary motivation for reading papers and books on exotic subjects. Currently the mathematical foundations of the project are more or less settled. The topics of interest for the (near) future are Modal Type Theory, Higher Geometry and Algebraic Quantum Field Theory (although, as in the past, the route towards attaining a decent understanding of these topics will probably lead me along a dozen other interesting areas).
+
+Anyway, the main areas of interest are the following ones:
+* Category theory
+* Differential topology
+* Gauge theory
+* Foundations of physics
 
 ### A little side note on the history of this compendium:
 
