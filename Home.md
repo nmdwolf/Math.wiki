@@ -7,7 +7,7 @@ This project started a while ago when I was an undergrad student at Ghent Univer
 
 ### Current goals
 
-After my career switch in 2020 (from the Physics department to the Bio-science department) this project got yet another purpose. Now it also served as the primary motivation for reading papers and books on exotic subjects. Currently the mathematical foundations of the project are more or less settled. The topics of interest for the (near) future are Modal Type Theory, Higher Geometry and Algebraic Quantum Field Theory (although, as in the past, the route towards attaining a decent understanding of these topics will probably lead me along a dozen other interesting areas).
+After my career switch in 2020 (from the Physics department to the Bio-science department) this project got yet another purpose. Now it also served as the primary motivation for reading papers and books on exotic subjects. Currently the mathematical foundations of the project are more or less settled. The topics of interest for the (near) future are Modal Type Theory, Higher Geometry and Algebraic Quantum Field Theory (although, as in the past, the route towards attaining a decent understanding of these topics will probably lead me along a dozen other interesting areas). At some point it would also be nice if the chapters about physics reach the same level of maturity as those on mathematics, but for the time being I am still not smart enough.
 
 Anyway, the main areas of interest are the following ones:
 * Category theory
