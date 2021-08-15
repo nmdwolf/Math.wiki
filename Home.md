@@ -15,6 +15,10 @@ Anyway, the main areas of interest are the following ones:
 * Gauge theory
 * Foundations of physics
 
-### A little side note on the history of this compendium:
+### Personal history
+
+In 2014 I started an undergraduate degree at Ghent University (Belgium) in Physics & Astronomy. From the start I knew I was more interested in the theoretical side of science in general, so I mainly selected mathematics and theoretical physics courses. For my master degree (2019) I did a thesis on symmetry-protected topological states and tensor networks "Spatial Symmetries and Symmetry Breaking with Matrix Product States". In February 2020 I started a PhD at the mathematical modelling department of the Bio-Science Faculty in Ghent where I now mainly work on uncertainty estimation in machine learning problems.
+
+### A little side note on the history of this compendium
 
 The true starting date of this project has been lost to time. The first drafts were only stored offline and at the time I started using GitHub for this project, it was located on a private university GitHub. The earliest commit on that repository date back to November 7, 2017. At that time the repository consisted of 87 files (mainly written in tex and many redundant files due to a misconfigured .gitignore-file). The topics already included things such as Measure Theory, Differential Geometry and Quantum Mechanics. (Apparently my fascination for category theory started later.)
